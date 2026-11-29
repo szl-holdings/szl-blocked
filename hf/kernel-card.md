@@ -7,7 +7,7 @@ tags:
   - governance
   - eu-ai-act
   - annex-iv
-  - doi:10.5281/zenodo.24239896
+  - doi:10.5281/zenodo.19944926
 ---
 
 <!-- Native artwork: szl-brand@4309f6fce89179331b0b3ed8c99494e76c5be256; Orbit v2 icon SHA-256 6e2b7d72a3af3d9602b79de41df0194ede6496a9661f057108ec224c0efc92e6. -->
@@ -103,3 +103,5 @@ This section adds required card sections the card above did not have. It states 
 ### Benchmarks
 
 Not yet benchmarked. As of 2026-11-12 this repository has no benchmark results (latency, throughput or correctness-vs-reference timings). Published builds: `torch-cpu`, `torch-universal`. No GPU build is published, so no GPU performance claim is made.
+
+The DOI tag identifies the related Ouroboros thesis series. The [szl-blocked software record](https://doi.org/10.5281/zenodo.24240408) identifies this kernel project.
