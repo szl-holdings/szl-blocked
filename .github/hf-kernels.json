@@ -1,5 +1,6 @@
 {
   "schema": "szl.hf-kernels/v1",
+  "variant_entrypoint": "root-and-nested",
   "$comment": "Consumed by .github/workflows/hf-kernel-publish.yml via scripts/szl_kernel_publish.py. This repository is the single source of the Hub kernel repo SZLHOLDINGS/szl-blocked and the only writer of it and of its model-repo twin. Kernel major (version) is the v<major> API channel, not the release semver.",
   "kernels": [
     {
