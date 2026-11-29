@@ -17,7 +17,9 @@ from pathlib import Path
 
 
 def _companion(kernel):
-    pkg = Path(kernel.__file__).parent.parent / "szl_euaiact"
+    entry_dir = Path(kernel.__file__).parent
+    variant_dir = entry_dir.parent if entry_dir.name == "szl_blocked" else entry_dir
+    pkg = variant_dir / "szl_euaiact"
     if not (pkg / "__init__.py").is_file():
         raise AssertionError(f"companion szl_euaiact is not shipped beside {kernel.__file__}")
     name = f"_szl_euaiact_smoke_{abs(hash(str(pkg)))}"
