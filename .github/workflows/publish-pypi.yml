@@ -38,6 +38,9 @@ on:
       - "**/pyproject.toml"
       - ".github/workflows/publish-pypi.yml"
       - ".github/scripts/szl_pypi_release_gate.py"
+      - "src/**"
+      - "torch-ext/**"
+      - "**/*.py"
 
 env:
   # name=directory[:github-environment]; separate packages with ';'
