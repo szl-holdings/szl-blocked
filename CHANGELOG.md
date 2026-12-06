@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- PyPI publication readiness (owner directive 2026-12-05; lifts the earlier `Private :: Do Not Upload` hold on this package): canonical `pyproject.toml` (setuptools>=77, PEP 639 license, torch-ext package discovery, `[tool.szl.release]` import gate), the canonical `publish-pypi.yml` workflow (szl.pypi-release.v2: Trusted Publishing OIDC, PEP 740 attestations, release-gated; pull_request and push runs build and gate only and never publish) and the canonical `.github/scripts/szl_pypi_release_gate.py` (identical bytes estate-wide). Release path: bump version on main, publish a GitHub Release tagged `v<version>`. Owner-side one-time steps: register the pending publisher for `szl-blocked` on pypi.org (szl-holdings org, workflow publish-pypi.yml, environment pypi) and enable this repository in Zenodo's GitHub integration so the `v0.1.0` release archive mints a DOI.
+
 ## 2026-10-13
 
 - One Hub writer: `hf-kernel-publish` (`.github/hf-kernels.json`, `scripts/szl_kernel_publish.py`)
