@@ -21,6 +21,12 @@ The only writer of both Hub repositories is [`hf-kernel-publish`](.github/workfl
 
 Public maturity stays limited while Hub residue (`model.joblib` if still listed) is quarantined and while product claims are forbidden by [szl-hf-frontier#7](https://github.com/szl-holdings/szl-hf-frontier/issues/7).
 
+## Scope and data boundary
+
+Clinical scope and data restrictions are UNKNOWN. The excerpt does not state that the repository is non-clinical, not for clinical use, or synthetic-only, and it states no patient-data, PHI, or clinical-record policy.
+
+GitHub source is the approved path. The Hub `model.joblib` artifact is quarantined executable serialization and must not be loaded with `joblib.load`. A successful kernel load is not a product qualification.
+
 ## What this is NOT
 
 - Hub `model.joblib` is **QUARANTINED** executable serialization. Do not `joblib.load` it. GitHub source is the approved path.
