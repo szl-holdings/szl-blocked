@@ -19,7 +19,7 @@ Source is this GitHub tree. Hub mirror: [`kernels/SZLHOLDINGS/szl-blocked`](http
 
 The only writer of both Hub repositories is [`hf-kernel-publish`](.github/workflows/hf-kernel-publish.yml), configured in [`.github/hf-kernels.json`](.github/hf-kernels.json). A published release builds `build/torch-cpu` and `build/torch-universal` from `torch-ext/` at the release commit, pushes them fast-forward to the kernel repo's `main` and `v1` branches, verifies the result through `get_kernel` in a fresh job, and only then turns the model repository into a pointer card. A weekly job re-verifies what the Hub serves.
 
-Public maturity stays limited while Hub residue (`model.joblib` if still listed) is quarantined and while product claims are forbidden by [szl-hf-frontier#7](https://github.com/szl-holdings/szl-hf-frontier/issues/7).
+Public maturity stays limited while Hub residue (`model.joblib` if still listed) is quarantined and while product claims are forbidden by szl-hf-frontier#7 (`szl-holdings/szl-hf-frontier/issues/7`, private repository; link removed).
 
 ## Scope and data boundary
 
