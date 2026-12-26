@@ -1,0 +1,4 @@
+# Preserve the direct build-tool versions admitted by szl-blocked#46.
+# Resolve and qualify the full Linux CPython 3.12 wheel closure before updates.
+build==1.2.2
+twine==6.1.0
